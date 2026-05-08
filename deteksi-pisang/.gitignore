@@ -1,3 +1,11 @@
+# --- Laravel Defaults ---
+/vendor
+/node_modules
+/public/storage
+/public/build
+/public/hot
+/storage/*.key
+/storage/pail
 *.log
 .DS_Store
 .env
@@ -12,13 +20,27 @@
 /.vscode
 /.zed
 /auth.json
-/node_modules
-/public/build
-/public/hot
-/public/storage
-/storage/*.key
-/storage/pail
-/vendor
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# --- Python & Machine Learning (TAMBAHKAN INI) ---
+.venv/
+env/
+venv/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- AI Models & Datasets (Sangat Besar) ---
+# Jika file model .h5 atau .pth kamu ada di folder tertentu, abaikan agar tidak kena limit
+*.h5
+*.pth
+*.pkl
+/dataset/
+/model_weights/
